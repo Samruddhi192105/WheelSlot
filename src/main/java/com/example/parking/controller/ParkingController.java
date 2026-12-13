@@ -2,7 +2,9 @@ package com.example.parking.controller;
 
 import com.example.parking.controller.dto.ParkRequest;
 import com.example.parking.controller.dto.ParkingConfigurationRequest;
+import com.example.parking.controller.dto.ParkingSpaceResponse;
 import com.example.parking.controller.dto.UnparkRequest;
+import com.example.parking.controller.dto.VehicleResponse;
 import com.example.parking.service.ParkingService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -22,15 +24,25 @@ public class ParkingController {
     }
 
     @PostMapping("/parking-spaces/configure")
-    public ResponseEntity<String> configureParkingSpaces(@RequestBody List<ParkingConfigurationRequest> configurations) {
+    public ResponseEntity<String> configureParkingSpaces(
+            @RequestBody List<ParkingConfigurationRequest> configurations) {
         parkingService.configureParkingSpaces(configurations);
         return new ResponseEntity<>("Parking spaces configured successfully.", HttpStatus.OK);
     }
 
     @GetMapping("/parking-spaces/vacancy")
     public ResponseEntity<Map<Integer, Long>> getVacantSpaces() {
-        Map<Integer, Long> vacantSpaces = parkingService.getVacantSpaces();
-        return new ResponseEntity<>(vacantSpaces, HttpStatus.OK);
+        return new ResponseEntity<>(parkingService.getVacantSpaces(), HttpStatus.OK);
+    }
+
+    @GetMapping("/parking-spaces")
+    public ResponseEntity<List<ParkingSpaceResponse>> getAllParkingSpaces() {
+        return ResponseEntity.ok(parkingService.getAllParkingSpaces());
+    }
+
+    @GetMapping("/vehicles")
+    public ResponseEntity<List<VehicleResponse>> getAllVehicles() {
+        return ResponseEntity.ok(parkingService.getAllVehicles());
     }
 
     @PostMapping("/park")

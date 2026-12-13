@@ -1,0 +1,11 @@
+import { useEffect, useState } from "react";
+import { CarFront, RefreshCw, Search } from "lucide-react";
+import { parkingApi } from "../services/parkingApi";
+
+export default function Vehicles({refreshKey,onToast}) {
+  const [vehicles,setVehicles]=useState([]);const [query,setQuery]=useState("");const [loading,setLoading]=useState(true);
+  async function load(){setLoading(true);try{setVehicles(await parkingApi.getVehicles());}catch(e){onToast({type:"error",message:e.message});}finally{setLoading(false);}}
+  useEffect(()=>{load();},[refreshKey]);
+  const filtered=vehicles.filter(v=>v.licensePlate?.toLowerCase().includes(query.toLowerCase()));
+  return <div className="page-stack"><section className="page-intro"><div className="eyebrow">VEHICLE DIRECTORY</div><h2>Vehicle register</h2><p>Search vehicles stored in the WheelSlot database.</p></section><section className="panel"><div className="panel-heading"><div><h3><CarFront size={18}/> Registered vehicles</h3><p className="panel-description">{vehicles.length} vehicle record(s)</p></div><button className="button button-secondary button-small" onClick={load} disabled={loading}><RefreshCw size={15} className={loading?"spin":""}/> Refresh</button></div><div className="table-toolbar"><div className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search registration number…"/></div></div>{loading?<div className="loading-line">Loading vehicles…</div>:filtered.length?<div className="table-wrap"><table><thead><tr><th>REGISTRATION</th><th>WHEEL CATEGORY</th><th>PARKING SPACE ID</th><th>STATUS</th></tr></thead><tbody>{filtered.map(v=><tr key={v.licensePlate}><td className="plate-cell">{v.licensePlate}</td><td>{v.wheelCount}-wheel</td><td className="mono-cell">{v.parkedInSpaceId||"—"}</td><td><span className={`status-tag ${v.parkedInSpaceId?"status-occupied":"status-vacant"}`}>{v.parkedInSpaceId?"PARKED":"NOT PARKED"}</span></td></tr>)}</tbody></table></div>:<div className="empty-state"><CarFront size={25}/><strong>No matching vehicles</strong><span>Try another registration number or park a vehicle.</span></div>}</section></div>;
+}
