@@ -19,7 +19,7 @@ export default function ParkingGrid({ spaces = [], compact = false }) {
                 const isOccupied = Boolean(space.occupied ?? space.isOccupied);
                 return (
                   <div className={`space-tile ${isOccupied ? "occupied" : "vacant"}`} key={space.id || `${category}-${index}`} title={isOccupied ? `Occupied by ${space.occupiedByVehicleLicensePlate || "vehicle"}` : "Available"}>
-                    <div className="space-tile-top"><span>{String(index + 1).padStart(2,"0")}</span>{isOccupied ? <CarFront size={17}/> : <CheckCircle2 size={16}/>}</div>
+                    <div className="space-tile-top"><span>{space.slotNumber || String(index + 1).padStart(2,"0")}</span>{isOccupied ? <CarFront size={17}/> : <CheckCircle2 size={16}/>}</div>
                     <div className="space-car">{isOccupied ? <CarFront size={compact ? 22 : 27}/> : <span className="vacant-dash">—</span>}</div>
                     <strong>{isOccupied ? "OCCUPIED" : "AVAILABLE"}</strong>
                     {isOccupied && <small>{space.occupiedByVehicleLicensePlate || "Vehicle parked"}</small>}

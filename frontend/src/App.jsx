@@ -10,6 +10,8 @@ import ParkVehicle from "./pages/ParkVehicle";
 import UnparkVehicle from "./pages/UnparkVehicle";
 import ConfigureParking from "./pages/ConfigureParking";
 import Vehicles from "./pages/Vehicles";
+import ParkingLots from "./pages/ParkingLots";
+import FindParking from "./pages/FindParking";
 
 const pageInfo = {
   "/": ["Overview", "Your parking operation at a glance"],
@@ -17,7 +19,9 @@ const pageInfo = {
   "/park": ["Park a vehicle", "Create a new parking entry"],
   "/unpark": ["Release vehicle", "Complete a vehicle exit"],
   "/configure": ["Configuration", "Manage parking capacity"],
-  "/vehicles": ["Vehicles", "Browse registered vehicles"]
+  "/vehicles": ["Vehicles", "Browse registered vehicles"],
+  "/lots": ["Parking facilities", "Manage WheelSlot locations"],
+  "/find": ["Find parking", "Discover nearby parking facilities"]
 };
 
 export default function App() {
@@ -42,6 +46,8 @@ export default function App() {
           <Route path="/unpark" element={<UnparkVehicle onToast={setToast} onChanged={changed}/>}/>
           <Route path="/configure" element={<ConfigureParking onToast={setToast} onChanged={changed} refreshKey={refreshKey}/>}/>
           <Route path="/vehicles" element={<Vehicles onToast={setToast} refreshKey={refreshKey}/>}/>
+          <Route path="/lots" element={<ParkingLots onToast={setToast} onChanged={changed} refreshKey={refreshKey}/>}/>
+          <Route path="/find" element={<FindParking onToast={setToast}/>}/>
           <Route path="*" element={<div className="panel"><h3>Page not found</h3><button className="button button-primary" onClick={()=>navigate("/")}>Back to overview</button></div>}/>
         </Routes>
         <footer className="app-footer"><span>© {new Date().getFullYear()} WheelSlot</span><span>SMART PARKING MANAGEMENT <i>•</i> LOCAL INSTANCE</span></footer>

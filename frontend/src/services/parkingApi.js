@@ -18,6 +18,38 @@ function messageFrom(error) {
 }
 
 export const parkingApi = {
+  async getParkingLots() {
+    try { return (await api.get("/parking-lots")).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async getParkingLot(id) {
+    try { return (await api.get(`/parking-lots/${id}`)).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async createParkingLot(payload) {
+    try { return (await api.post("/parking-lots", payload)).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async updateParkingLot(id, payload) {
+    try { return (await api.put(`/parking-lots/${id}`, payload)).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async updateParkingLotStatus(id, active) {
+    try { return (await api.patch(`/parking-lots/${id}/status`, { active })).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async getLotSpaces(id) {
+    try { return (await api.get(`/parking-lots/${id}/spaces`)).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async getLotVacancy(id) {
+    try { return (await api.get(`/parking-lots/${id}/vacancy`)).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
+  async configureLotParking(id, payload) {
+    try { return (await api.post(`/parking-lots/${id}/spaces/configure`, payload)).data; }
+    catch (error) { throw new Error(messageFrom(error)); }
+  },
   async getVacancy() {
     try { return (await api.get("/parking-spaces/vacancy")).data; }
     catch (error) { throw new Error(messageFrom(error)); }

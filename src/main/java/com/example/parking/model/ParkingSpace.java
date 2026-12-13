@@ -5,7 +5,8 @@ import jakarta.persistence.*;
 import java.util.UUID;
 
 @Entity
-@Table(name = "parking_spaces")
+@Table(name = "parking_spaces",
+        uniqueConstraints = @UniqueConstraint(name = "uk_parking_lot_slot", columnNames = {"parking_lot_id", "slot_number"}))
 public class ParkingSpace {
 
     @Id
@@ -14,6 +15,11 @@ public class ParkingSpace {
     private boolean isOccupied;
     @Column(unique = true, nullable = true)
     private String occupiedByVehicleLicensePlate;
+    @Column(name = "slot_number")
+    private String slotNumber;
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "parking_lot_id")
+    private ParkingLot parkingLot;
 
     public ParkingSpace() {
         this.id = UUID.randomUUID().toString();
@@ -22,6 +28,13 @@ public class ParkingSpace {
     public ParkingSpace(int wheelCategory) {
         this();
         this.wheelCategory = wheelCategory;
+        this.isOccupied = false;
+    }
+    public ParkingSpace(ParkingLot parkingLot, int wheelCategory, String slotNumber) {
+        this();
+        this.parkingLot = parkingLot;
+        this.wheelCategory = wheelCategory;
+        this.slotNumber = slotNumber;
         this.isOccupied = false;
     }
 
@@ -56,4 +69,8 @@ public class ParkingSpace {
     public void setOccupiedByVehicleLicensePlate(String occupiedByVehicleLicensePlate) {
         this.occupiedByVehicleLicensePlate = occupiedByVehicleLicensePlate;
     }
+    public String getSlotNumber() { return slotNumber; }
+    public void setSlotNumber(String slotNumber) { this.slotNumber = slotNumber; }
+    public ParkingLot getParkingLot() { return parkingLot; }
+    public void setParkingLot(ParkingLot parkingLot) { this.parkingLot = parkingLot; }
 }

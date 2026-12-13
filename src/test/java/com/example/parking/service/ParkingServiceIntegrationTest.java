@@ -5,6 +5,9 @@ import com.example.parking.exception.ParkingException;
 import com.example.parking.exception.ResourceNotFoundException;
 import com.example.parking.repository.ParkingSpaceRepository;
 import com.example.parking.repository.VehicleRepository;
+import com.example.parking.repository.ParkingLotRepository;
+import com.example.parking.controller.dto.ParkingLotRequest;
+import com.example.parking.controller.dto.ParkingConfigurationRequest;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -14,6 +17,10 @@ import org.springframework.test.annotation.DirtiesContext;
 
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.Callable;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.Future;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -28,6 +35,8 @@ class ParkingServiceIntegrationTest {
     private ParkingSpaceRepository parkingSpaceRepository;
     @Autowired
     private VehicleRepository vehicleRepository;
+    @Autowired
+    private ParkingLotRepository parkingLotRepository;
 
     @BeforeEach
     void setUp() {
@@ -174,5 +183,75 @@ class ParkingServiceIntegrationTest {
 
         assertThrows(ParkingException.class, () -> parkingService.configureParkingSpaces(newConfig),
                 "Should throw exception when trying to reduce occupied spaces");
+    }
+
+    @Test
+    @DisplayName("Parking facilities have independent capacity and parking allocation")
+    void testIndependentFacilities() {
+        var lotA = parkingService.createParkingLot(new ParkingLotRequest(
+                "Facility A", "A", "Address A", null, null, null, null, null, null, null, null, true));
+        var lotB = parkingService.createParkingLot(new ParkingLotRequest(
+                "Facility B", "B", "Address B", null, null, null, null, null, null, null, null, true));
+
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 1, lotA.id())));
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 2, lotB.id())));
+
+        var resultA = parkingService.parkVehicle("A-001", 2, lotA.id());
+        var resultB = parkingService.parkVehicle("B-001", 2, lotB.id());
+
+        assertThat(resultA.parkingLotId()).isEqualTo(lotA.id());
+        assertThat(resultB.parkingLotId()).isEqualTo(lotB.id());
+        assertThat(parkingService.getVacantSpaces(lotA.id()).getOrDefault(2, 0L)).isEqualTo(0L);
+        assertThat(parkingService.getVacantSpaces(lotB.id())).containsEntry(2, 1L);
+    }
+
+    @Test
+    @DisplayName("Parking reports no configured spaces and rejects inactive facilities")
+    void testAccurateFailureMessages() {
+        var lot = parkingService.createParkingLot(new ParkingLotRequest(
+                "Facility C", null, "Address C", null, null, null, null, null, null, null, null, true));
+
+        var noSpaces = assertThrows(ParkingException.class,
+                () -> parkingService.parkVehicle("C-001", 3, lot.id()));
+        assertThat(noSpaces.getMessage()).contains("No parking spaces have been configured");
+
+        parkingService.updateParkingLotStatus(lot.id(), false);
+        var inactive = assertThrows(ParkingException.class,
+                () -> parkingService.parkVehicle("C-002", 3, lot.id()));
+        assertThat(inactive.getMessage()).isEqualTo("Selected parking facility is inactive.");
+
+        assertThrows(ParkingException.class,
+                () -> parkingService.parkVehicle("C-003", 5, lot.id()));
+    }
+
+    @Test
+    @DisplayName("Concurrent requests cannot allocate the same final space")
+    void testConcurrentAllocation() throws Exception {
+        var lot = parkingService.createParkingLot(new ParkingLotRequest(
+                "Concurrent Lot", null, "Address", null, null, null, null, null, null, null, null, true));
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(4, 1, lot.id())));
+
+        ExecutorService executor = Executors.newFixedThreadPool(2);
+        try {
+            Future<?> first = executor.submit((Callable<Void>) () -> {
+                parkingService.parkVehicle("CON1", 4, lot.id());
+                return null;
+            });
+            Future<?> second = executor.submit((Callable<Void>) () -> {
+                parkingService.parkVehicle("CON2", 4, lot.id());
+                return null;
+            });
+
+            int successes = 0;
+            for (Future<?> future : List.of(first, second)) {
+                try { future.get(); successes++; }
+                catch (java.util.concurrent.ExecutionException ex) {
+                    assertThat(ex.getCause()).isInstanceOf(ParkingException.class);
+                }
+            }
+            assertThat(successes).isEqualTo(1);
+        } finally {
+            executor.shutdownNow();
+        }
     }
 }

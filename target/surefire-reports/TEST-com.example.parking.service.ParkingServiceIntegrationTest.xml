@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.parking.service.ParkingServiceIntegrationTest" time="8.598" tests="12" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\PROJECTS\Wheel-Based-Parking-Management-System\target\test-classes;D:\PROJECTS\Wheel-Based-Parking-Management-System\target\classes;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.5\spring-boot-starter-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.5\spring-boot-starter-aop-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aop\6.1.6\spring-aop-6.1.6.jar;C:\Users\HP\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.5\spring-boot-starter-jdbc-3.2.5.jar;C:\Users\HP\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jdbc\6.1.6\spring-jdbc-6.1.6.jar;C:\Users\HP\.m2\repository\org\hibernate\orm\hibernate-core\6.4.4.Final\hibernate-core-6.4.4.Final.jar;C:\Users\HP\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\HP\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\HP\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\HP\.m2\repository\io\smallrye\jandex\3.1.2\jandex-3.1.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy\1.14.13\byte-buddy-1.14.13.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\HP\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\HP\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\HP\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-jpa\3.2.5\spring-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-commons\3.2.5\spring-data-commons-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-orm\6.1.6\spring-orm-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-context\6.1.6\spring-context-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-tx\6.1.6\spring-tx-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-beans\6.1.6\spring-beans-6.1.6.jar;C:\Users\HP\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\HP\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aspects\6.1.6\spring-aspects-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.5\spring-boot-starter-web-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.5\spring-boot-starter-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot\3.2.5\spring-boot-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.5\spring-boot-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.5\spring-boot-starter-logging-3.2.5.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\HP\.m2\repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;C:\Users\HP\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.5\spring-boot-starter-json-3.2.5.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.5\spring-boot-starter-tomcat-3.2.5.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.20\tomcat-embed-core-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.20\tomcat-embed-el-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.20\tomcat-embed-websocket-10.1.20.jar;C:\Users\HP\.m2\repository\org\springframework\spring-web\6.1.6\spring-web-6.1.6.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-observation\1.12.5\micrometer-observation-1.12.5.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-commons\1.12.5\micrometer-commons-1.12.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-webmvc\6.1.6\spring-webmvc-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-expression\6.1.6\spring-expression-6.1.6.jar;C:\Users\HP\.m2\repository\org\postgresql\postgresql\42.6.2\postgresql-42.6.2.jar;C:\Users\HP\.m2\repository\org\checkerframework\checker-qual\3.31.0\checker-qual-3.31.0.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.5\spring-boot-starter-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test\3.2.5\spring-boot-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.5\spring-boot-test-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\HP\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\HP\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\HP\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\HP\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\HP\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\HP\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\HP\.m2\repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\HP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar;C:\Users\HP\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;C:\Users\HP\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\HP\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-core\6.1.6\spring-core-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jcl\6.1.6\spring-jcl-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-test\6.1.6\spring-test-6.1.6.jar;C:\Users\HP\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\HP\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\HP\AppData\Local\Temp\surefire14568918053291564716\surefirebooter-20261213121748984_3.jar C:\Users\HP\AppData\Local\Temp\surefire14568918053291564716 2026-12-13T12-17-48_793-jvmRun1 surefire-20261213121748984_1tmp surefire_0-20261213121748984_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\PROJECTS\Wheel-Based-Parking-Management-System\target\test-classes;D:\PROJECTS\Wheel-Based-Parking-Management-System\target\classes;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.5\spring-boot-starter-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.5\spring-boot-starter-aop-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aop\6.1.6\spring-aop-6.1.6.jar;C:\Users\HP\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.5\spring-boot-starter-jdbc-3.2.5.jar;C:\Users\HP\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jdbc\6.1.6\spring-jdbc-6.1.6.jar;C:\Users\HP\.m2\repository\org\hibernate\orm\hibernate-core\6.4.4.Final\hibernate-core-6.4.4.Final.jar;C:\Users\HP\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\HP\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\HP\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\HP\.m2\repository\io\smallrye\jandex\3.1.2\jandex-3.1.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy\1.14.13\byte-buddy-1.14.13.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\HP\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\HP\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\HP\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-jpa\3.2.5\spring-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-commons\3.2.5\spring-data-commons-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-orm\6.1.6\spring-orm-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-context\6.1.6\spring-context-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-tx\6.1.6\spring-tx-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-beans\6.1.6\spring-beans-6.1.6.jar;C:\Users\HP\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\HP\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aspects\6.1.6\spring-aspects-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.5\spring-boot-starter-web-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.5\spring-boot-starter-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot\3.2.5\spring-boot-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.5\spring-boot-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.5\spring-boot-starter-logging-3.2.5.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\HP\.m2\repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;C:\Users\HP\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.5\spring-boot-starter-json-3.2.5.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.5\spring-boot-starter-tomcat-3.2.5.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.20\tomcat-embed-core-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.20\tomcat-embed-el-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.20\tomcat-embed-websocket-10.1.20.jar;C:\Users\HP\.m2\repository\org\springframework\spring-web\6.1.6\spring-web-6.1.6.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-observation\1.12.5\micrometer-observation-1.12.5.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-commons\1.12.5\micrometer-commons-1.12.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-webmvc\6.1.6\spring-webmvc-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-expression\6.1.6\spring-expression-6.1.6.jar;C:\Users\HP\.m2\repository\org\postgresql\postgresql\42.6.2\postgresql-42.6.2.jar;C:\Users\HP\.m2\repository\org\checkerframework\checker-qual\3.31.0\checker-qual-3.31.0.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.5\spring-boot-starter-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test\3.2.5\spring-boot-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.5\spring-boot-test-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\HP\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\HP\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\HP\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\HP\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\HP\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\HP\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\HP\.m2\repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\HP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar;C:\Users\HP\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;C:\Users\HP\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\HP\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-core\6.1.6\spring-core-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jcl\6.1.6\spring-jcl-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-test\6.1.6\spring-test-6.1.6.jar;C:\Users\HP\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\HP\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\PROJECTS\Wheel-Based-Parking-Management-System"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\HP\AppData\Local\Temp\surefire14568918053291564716\surefirebooter-20261213121748984_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12.1+1-LTS"/>
+    <property name="user.name" value="HP"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.12.1+1"/>
+    <property name="localRepository" value="C:\Users\HP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\HP\AppData\Local\Temp\"/>
+    <property name="com.zaxxer.hikari.pool_number" value="13"/>
+    <property name="java.version" value="21.0.12.1"/>
+    <property name="user.dir" value="D:\PROJECTS\Wheel-Based-Parking-Management-System"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="28740"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\MongoDB\Server\8.2\bin;C:\Program Files\MongoDB\Tools\100\bin;D:\Git\cmd;C:\Program Files\nodejs\;C:\Users\HP\Downloads\php-8.5.5-Win32-vs17-x64;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\apache-maven-3.9.16\bin;C:\Program Files\PostgreSQL\18\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\HP\AppData\Local\Programs\Python\Launcher\;C:\Users\HP\AppData\Local\Microsoft\WindowsApps;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\HP\AppData\Local\GitHubDesktop\bin;C:\Users\HP\AppData\Roaming\npm;C:\Users\HP\AppData\Local\Python\bin;C:\Users\HP\AppData\Local\Programs\Ollama;C:\Users\HP\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\HP\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\node_modules.asar.unpacked\@vscode\ripgrep-universal\bin\win32-x64;c:\Users\HP\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\node_modules.asar.unpacked\@microsoft\copilot-sdk-win32-x64\ripgrep\bin\win32-x64;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.12.1+1-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testConcurrentAllocation" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="1.145">
+    <system-out><![CDATA[2026-12-13T12:17:56.618+05:30  INFO 28740 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.parking.service.ParkingServiceIntegrationTest]: ParkingServiceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-13T12:17:56.649+05:30  INFO 28740 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.parking.ParkingApplication for test class com.example.parking.service.ParkingServiceIntegrationTest
+2026-12-13T12:17:56.676+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:17:56.689+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-13T12:17:56.695+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:17:56.722+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:17:56.722+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:17:56.874+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:17:56.888+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:17:56.960+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:17:56.962+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:17:56.966+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:17:56.967+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-13T12:17:56.969+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:17:56.970+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-13T12:17:57.077+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:17:57.087+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:17:57.224+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:17:57.352+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.651 seconds (process running for 8.216)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and not(ps1_0.is_occupied)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+]]></system-out>
+  </testcase>
+  <testcase name="testUnparkVehicleFreesSpace" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.973">
+    <system-out><![CDATA[2026-12-13T12:17:57.816+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:17:57.822+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-13T12:17:57.823+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:17:57.891+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:17:57.892+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:17:58.133+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:17:58.147+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:17:58.242+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:17:58.245+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:17:58.249+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:17:58.250+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-13T12:17:58.252+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:17:58.252+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-13T12:17:58.350+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:17:58.362+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:17:58.560+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:17:58.671+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.845 seconds (process running for 9.535)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: update vehicles set parked_in_space_id=?,wheel_count=? where license_plate=?
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.occupied_by_vehicle_license_plate=?
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+]]></system-out>
+  </testcase>
+  <testcase name="testConfigureParkingSpacesWithOccupiedSpaces" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.764">
+    <system-out><![CDATA[2026-12-13T12:17:58.792+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:17:58.796+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-12-13T12:17:58.797+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:17:58.822+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:17:58.823+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:17:58.988+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:17:59.000+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:17:59.064+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:17:59.066+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:17:59.071+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:17:59.072+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-13T12:17:59.073+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn30: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:17:59.074+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-13T12:17:59.153+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:17:59.162+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:17:59.335+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:17:59.435+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.635 seconds (process running for 10.3)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+]]></system-out>
+  </testcase>
+  <testcase name="testParkVehicleCorrectCategory" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.724">
+    <system-out><![CDATA[2026-12-13T12:17:59.558+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:17:59.561+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-12-13T12:17:59.562+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:17:59.585+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:17:59.585+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:17:59.747+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:17:59.761+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:17:59.830+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:17:59.832+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:17:59.839+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:17:59.840+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-13T12:17:59.842+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection conn40: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:17:59.842+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-13T12:17:59.978+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:17:59.991+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:00.115+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:00.221+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.656 seconds (process running for 11.085)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.occupied_by_vehicle_license_plate=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+]]></system-out>
+  </testcase>
+  <testcase name="testUnparkNotParkedVehicle" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.661">
+    <system-out><![CDATA[2026-12-13T12:18:00.288+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:00.292+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-12-13T12:18:00.294+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:00.316+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:00.317+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:00.483+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:00.500+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:00.562+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:00.565+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:00.569+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:00.571+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-12-13T12:18:00.573+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection conn50: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:00.573+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-12-13T12:18:00.662+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:00.670+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:00.788+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:00.917+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.621 seconds (process running for 11.781)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+]]></system-out>
+  </testcase>
+  <testcase name="testAccurateFailureMessages" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.588">
+    <system-out><![CDATA[2026-12-13T12:18:00.946+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:00.948+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-12-13T12:18:00.948+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:00.969+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:00.970+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:01.113+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:01.125+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:01.187+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:01.189+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:01.194+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:01.194+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2026-12-13T12:18:01.196+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection conn60: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:01.196+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2026-12-13T12:18:01.274+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:01.280+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:01.393+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:01.471+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.52 seconds (process running for 12.334)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and not(ps1_0.is_occupied)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: update parking_lots set active=?,address=?,city=?,closing_time=?,contact_number=?,created_at=?,description=?,latitude=?,longitude=?,name=?,opening_time=?,postal_code=?,state=? where id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and not(ps1_0.is_occupied)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+]]></system-out>
+  </testcase>
+  <testcase name="testUnparkNonExistentVehicle" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.593">
+    <system-out><![CDATA[2026-12-13T12:18:01.535+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:01.538+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2026-12-13T12:18:01.540+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:01.558+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:01.559+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:01.703+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:01.729+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 26 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:01.783+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:01.786+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:01.792+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:01.793+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
+2026-12-13T12:18:01.795+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-8 - Added connection conn70: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:01.795+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
+2026-12-13T12:18:01.911+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:01.919+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:02.027+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:02.112+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.571 seconds (process running for 12.976)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+]]></system-out>
+  </testcase>
+  <testcase name="testParkAlreadyParkedVehicle" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.56">
+    <system-out><![CDATA[2026-12-13T12:18:02.129+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:02.130+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
+2026-12-13T12:18:02.131+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:02.149+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:02.150+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:02.279+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:02.292+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:02.371+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:02.373+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:02.378+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:02.379+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Starting...
+2026-12-13T12:18:02.380+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-9 - Added connection conn80: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:02.380+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Start completed.
+2026-12-13T12:18:02.457+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:02.463+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:02.560+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:02.638+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.506 seconds (process running for 13.502)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+]]></system-out>
+  </testcase>
+  <testcase name="testIndependentFacilities" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.622">
+    <system-out><![CDATA[2026-12-13T12:18:02.692+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:02.696+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown initiated...
+2026-12-13T12:18:02.698+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:02.721+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:02.721+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:02.851+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:02.866+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:02.932+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:02.934+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:02.938+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:02.939+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Starting...
+2026-12-13T12:18:02.941+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-10 - Added connection conn90: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:02.941+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Start completed.
+2026-12-13T12:18:03.013+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:03.021+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:03.117+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:03.192+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.491 seconds (process running for 14.056)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and not(ps1_0.is_occupied)
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and not(ps1_0.is_occupied)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+]]></system-out>
+  </testcase>
+  <testcase name="testRealTimeVacantSpaces" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.675">
+    <system-out><![CDATA[2026-12-13T12:18:03.313+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:03.315+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Shutdown initiated...
+2026-12-13T12:18:03.317+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:03.332+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:03.333+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:03.455+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:03.463+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:03.559+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:03.561+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:03.565+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:03.566+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Starting...
+2026-12-13T12:18:03.568+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-11 - Added connection conn100: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:03.568+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Start completed.
+2026-12-13T12:18:03.662+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:03.674+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:03.791+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:03.894+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.575 seconds (process running for 14.757)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: update vehicles set parked_in_space_id=?,wheel_count=? where license_plate=?
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+]]></system-out>
+  </testcase>
+  <testcase name="testConfigureParkingSpaces" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.696">
+    <system-out><![CDATA[2026-12-13T12:18:03.990+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:03.992+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown initiated...
+2026-12-13T12:18:03.994+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:04.013+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:04.014+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:04.147+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:04.160+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:04.214+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:04.216+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:04.221+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:04.222+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Starting...
+2026-12-13T12:18:04.223+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-12 - Added connection conn110: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:04.223+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Start completed.
+2026-12-13T12:18:04.290+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:04.297+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:04.425+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:04.512+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.516 seconds (process running for 15.376)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select count(*) from parking_spaces ps1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: delete from parking_spaces where id=?
+Hibernate: delete from parking_spaces where id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select count(*) from parking_spaces ps1_0
+]]></system-out>
+  </testcase>
+  <testcase name="testParkVehicleNoVacantSpace" classname="com.example.parking.service.ParkingServiceIntegrationTest" time="0.525">
+    <system-out><![CDATA[2026-12-13T12:18:04.691+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-13T12:18:04.696+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown initiated...
+2026-12-13T12:18:04.698+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:18:04.722+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Starting ParkingServiceIntegrationTest using Java 21.0.12.1 with PID 28740 (started by HP in D:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-13T12:18:04.722+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-13T12:18:04.867+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:18:04.879+05:30  INFO 28740 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 3 JPA repository interfaces.
+2026-12-13T12:18:04.931+05:30  INFO 28740 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:18:04.933+05:30  INFO 28740 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:18:04.937+05:30  INFO 28740 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:18:04.938+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Starting...
+2026-12-13T12:18:04.939+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-13 - Added connection conn120: url=jdbc:h2:mem:testdb user=SA
+2026-12-13T12:18:04.940+05:30  INFO 28740 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Start completed.
+2026-12-13T12:18:05.002+05:30  INFO 28740 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-13T12:18:05.008+05:30  INFO 28740 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+2026-12-13T12:18:05.097+05:30  WARN 28740 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-13T12:18:05.162+05:30  INFO 28740 --- [           main] c.e.p.s.ParkingServiceIntegrationTest    : Started ParkingServiceIntegrationTest in 0.462 seconds (process running for 16.026)
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.id=?
+Hibernate: insert into parking_spaces (is_occupied,occupied_by_vehicle_license_plate,parking_lot_id,slot_number,wheel_category,id) values (?,?,?,?,?,?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: insert into vehicles (parked_in_space_id,wheel_count,license_plate) values (?,?,?)
+Hibernate: update parking_spaces set is_occupied=?,occupied_by_vehicle_license_plate=?,parking_lot_id=?,slot_number=?,wheel_category=? where id=?
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 where ps1_0.wheel_category=? and not(ps1_0.is_occupied)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select v1_0.license_plate,v1_0.parked_in_space_id,v1_0.wheel_count from vehicles v1_0 where v1_0.license_plate=?
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0 where ps1_0.parking_lot_id=? and ps1_0.wheel_category=? and ps1_0.is_occupied=false order by ps1_0.slot_number for update
+Hibernate: select count(ps1_0.id) from parking_spaces ps1_0 left join parking_lots pl1_0 on pl1_0.id=ps1_0.parking_lot_id where pl1_0.id=? and ps1_0.wheel_category=?
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,8 +1,10 @@
 import { NavLink } from "react-router-dom";
-import { Activity, CarFront, CircleParking, LayoutDashboard, Settings2, Truck, X } from "lucide-react";
+import { Activity, Building2, CarFront, CircleParking, LayoutDashboard, MapPinned, Settings2, Truck, X } from "lucide-react";
 
 const links = [
   { to: "/", label: "Overview", icon: LayoutDashboard, end: true },
+  { to: "/lots", label: "Parking facilities", icon: Building2 },
+  { to: "/find", label: "Find parking", icon: MapPinned },
   { to: "/spaces", label: "Parking spaces", icon: CircleParking },
   { to: "/park", label: "Park a vehicle", icon: CarFront },
   { to: "/unpark", label: "Release vehicle", icon: Truck },

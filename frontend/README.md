@@ -1,5 +1,17 @@
 # React + Vite
 
+## Google Maps setup
+
+Copy `.env.example` to `.env` and set `VITE_GOOGLE_MAPS_API_KEY`.
+
+In Google Cloud Console:
+1. Create or select a project and enable Maps JavaScript API and Places API.
+2. Enable billing for the project.
+3. Restrict the browser key to your local/production HTTP referrers.
+4. Restrict the key to Maps JavaScript API and Places API.
+
+The application continues to work without this key. Managed facilities and availability always come from the WheelSlot backend; external Places results are labeled as external and have unknown availability.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
