@@ -75,6 +75,24 @@ function SelectedMapView({ selectedPosition }) {
   return null;
 }
 
+function UserLocationView({ position }) {
+  const map = useMap();
+  useEffect(() => {
+    if (position) map.flyTo(position, Math.max(map.getZoom(), 13), { duration: 0.5 });
+  }, [map, position]);
+  return null;
+}
+
+function FacilityBounds({ positions }) {
+  const map = useMap();
+  useEffect(() => {
+    if (positions.length > 1) {
+      map.fitBounds(positions, { padding: [28, 28], maxZoom: 13 });
+    }
+  }, [map, positions]);
+  return null;
+}
+
 export default function FindParking({ onToast }) {
   const [lots, setLots] = useState([]);
   const [selected, setSelected] = useState(null);
@@ -86,6 +104,7 @@ export default function FindParking({ onToast }) {
   const [loadingLots, setLoadingLots] = useState(true);
   const [lotsError, setLotsError] = useState("");
   const [searching, setSearching] = useState(false);
+  const [tileError, setTileError] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -99,16 +118,13 @@ export default function FindParking({ onToast }) {
   const coordinateLots = useMemo(() => lots
     .map(lot => ({ lot, position: coordinatesFor(lot) }))
     .filter(entry => entry.position), [lots]);
+  const markerPositions = useMemo(() => coordinateLots.map(entry => entry.position), [coordinateLots]);
   const mapCenter = coordinateLots[0]?.position || userLocation || [20, 0];
-  const selectedPosition = selected?.external
-    ? coordinatesFor(selected)
-    : coordinatesFor(selected);
+  const selectedPosition = coordinatesFor(selected);
   const directionsUrl = selectedPosition
-    ? `https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=${
-      userLocation
-        ? `${userLocation[0]},${userLocation[1]}%3B${selectedPosition[0]},${selectedPosition[1]}`
-        : `${selectedPosition[0]},${selectedPosition[1]}`
-    }`
+    ? userLocation
+      ? `https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=${userLocation[0]},${userLocation[1]}%3B${selectedPosition[0]},${selectedPosition[1]}`
+      : `https://www.openstreetmap.org/?mlat=${selectedPosition[0]}&mlon=${selectedPosition[1]}#map=16/${selectedPosition[0]}/${selectedPosition[1]}`
     : null;
 
   function locateUser() {
@@ -212,8 +228,11 @@ export default function FindParking({ onToast }) {
           <TileLayer
             attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
             url={OSM_TILE_URL}
+            eventHandlers={{ tileerror: () => setTileError(true) }}
           />
           <SelectedMapView selectedPosition={selectedPosition}/>
+          <UserLocationView position={userLocation}/>
+          <FacilityBounds positions={markerPositions}/>
           {coordinateLots.map(({ lot, position }) => (
             <Marker
               key={lot.id}
@@ -230,7 +249,7 @@ export default function FindParking({ onToast }) {
               eventHandlers={{ click: () => setSelected(place) }}
             />
           ))}
-          {userLocation && <CircleMarker center={userLocation} radius={7} pathOptions={{ color:"#fff", weight:2, fillColor:"#2563eb", fillOpacity:1 }}/>}
+          {userLocation && <CircleMarker center={userLocation} radius={7} pathOptions={{ color:"#fff", weight:2, fillColor:"#ff982f", fillOpacity:1 }}/>}
         </MapContainer>}
       </div>
       <aside className="panel map-details">
@@ -247,7 +266,7 @@ export default function FindParking({ onToast }) {
                 <span><strong>{occupiedSpaces}</strong>Occupied</span>
               </div>
               <div className="map-actions">
-                {directionsUrl && <a className="button button-secondary" href={directionsUrl} target="_blank" rel="noreferrer"><Navigation size={16}/>Directions in OpenStreetMap</a>}
+                {directionsUrl && <a className="button button-secondary" href={directionsUrl} target="_blank" rel="noreferrer"><Navigation size={16}/>{userLocation ? "Directions in OpenStreetMap" : "Open destination in OpenStreetMap"}</a>}
                 {selected.active && <Link className="button button-primary" to={`/spaces?lotId=${encodeURIComponent(selected.id)}`}><CircleParking size={16}/>View parking spaces</Link>}
                 <button className="button button-secondary button-small" onClick={refreshSelected}>Refresh availability</button>
               </div>
@@ -259,6 +278,7 @@ export default function FindParking({ onToast }) {
         {!loadingLots && !lotsError && !lots.length && <div className="empty-state"><CircleParking size={24}/><strong>No facilities registered</strong><span>Add a facility in Parking facilities.</span></div>}
       </aside>
     </div>
+    {tileError && <div className="inline-alert">OpenStreetMap tiles could not be loaded. Check your connection or try again later.</div>}
     <p className="map-service-note">Map tiles &copy; OpenStreetMap contributors. External search results use the public Nominatim service and are not WheelSlot facilities.</p>
   </div>;
 }

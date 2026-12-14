@@ -1,28 +1,19 @@
-# React + Vite
+# WheelSlot frontend
 
-## Google Maps setup
+## Run locally
 
-Copy `.env.example` to `.env` and set `VITE_GOOGLE_MAPS_API_KEY`.
+Create `frontend/.env` with the backend URL if it differs from the default:
 
-In Google Cloud Console:
-1. Create or select a project and enable Maps JavaScript API and Places API.
-2. Enable billing for the project.
-3. Restrict the browser key to your local/production HTTP referrers.
-4. Restrict the key to Maps JavaScript API and Places API.
+```env
+VITE_API_BASE_URL=http://localhost:8080/parking-system
+```
 
-The application continues to work without this key. Managed facilities and availability always come from the WheelSlot backend; external Places results are labeled as external and have unknown availability.
+No map API key or billing account is needed. The map uses Leaflet with OpenStreetMap tiles. WheelSlot facility markers and availability come from the Spring Boot API. Browser geolocation requires user permission and a secure context (HTTPS, or localhost).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Map services and usage policies
 
-Currently, two official plugins are available:
+- The map displays OpenStreetMap tiles with attribution. Public tile servers are capacity-limited; follow the [OpenStreetMap tile usage policy](https://operations.osmfoundation.org/policies/tiles/), do not bulk-download or prefetch tiles, and use a suitable tile provider or self-host tiles for production/high traffic.
+- Submitted external-place searches use Nominatim's public search API, only on explicit form submission (not autocomplete), with in-session result caching and at most one uncached request per second. Follow the [Nominatim usage policy](https://operations.osmfoundation.org/policies/nominatim/). The public endpoint is best-effort and not intended for heavy or production-scale use. For higher traffic, use a compliant provider or a self-hosted instance.
+- Directions open OpenStreetMap's directions page; routing is provided by its configured routing engine and is subject to that service's availability and policy.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+External search results are labeled separately from WheelSlot facilities. Their availability is unknown and they cannot be selected for WheelSlot parking.
