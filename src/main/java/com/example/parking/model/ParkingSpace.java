@@ -17,6 +17,10 @@ public class ParkingSpace {
     private String occupiedByVehicleLicensePlate;
     @Column(name = "slot_number")
     private String slotNumber;
+    @Column(nullable = false)
+    private boolean reserved = false;
+    private String reservedFor;
+    private String reservedByUserId;
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "parking_lot_id")
     private ParkingLot parkingLot;
@@ -71,6 +75,12 @@ public class ParkingSpace {
     }
     public String getSlotNumber() { return slotNumber; }
     public void setSlotNumber(String slotNumber) { this.slotNumber = slotNumber; }
+    public boolean isReserved() { return reserved; }
+    public void setReserved(boolean reserved) { this.reserved = reserved; }
+    public String getReservedFor() { return reservedFor; }
+    public void setReservedFor(String reservedFor) { this.reservedFor = reservedFor; }
+    public String getReservedByUserId() { return reservedByUserId; }
+    public void setReservedByUserId(String reservedByUserId) { this.reservedByUserId = reservedByUserId; }
     public ParkingLot getParkingLot() { return parkingLot; }
     public void setParkingLot(ParkingLot parkingLot) { this.parkingLot = parkingLot; }
 }

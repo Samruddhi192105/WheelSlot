@@ -14,6 +14,8 @@ public class Vehicle {
     private int wheelCount;
     @Column(nullable = true)
     private String parkedInSpaceId;
+    @Column(nullable = true)
+    private String ownerId;
 
     public Vehicle() {
     }
@@ -45,5 +47,13 @@ public class Vehicle {
 
     public void setParkedInSpaceId(String parkedInSpaceId) {
         this.parkedInSpaceId = parkedInSpaceId;
+    }
+
+    public String getOwnerId() {
+        return ownerId;
+    }
+
+    public void setOwnerId(String ownerId) {
+        this.ownerId = ownerId;
     }
 }

@@ -1,41 +1,97 @@
 import { NavLink } from "react-router-dom";
-import { Activity, Building2, CarFront, CircleParking, LayoutDashboard, MapPinned, Settings2, Truck, X } from "lucide-react";
+import {
+  ArrowLeftRight,
+  CarFront,
+  Grid2x2,
+  History,
+  LayoutDashboard,
+  LogOut,
+  Settings,
+  X
+} from "lucide-react";
+import { useAuth } from "../context/AuthContext";
+import { initials } from "../utils/formatters";
+import { WheelSlotLogo } from "./VehicleIcons";
 
-const links = [
-  { to: "/", label: "Overview", icon: LayoutDashboard, end: true },
-  { to: "/lots", label: "Parking facilities", icon: Building2 },
-  { to: "/find", label: "Find parking", icon: MapPinned },
-  { to: "/spaces", label: "Parking spaces", icon: CircleParking },
-  { to: "/park", label: "Park a vehicle", icon: CarFront },
-  { to: "/unpark", label: "Release vehicle", icon: Truck },
-  { to: "/configure", label: "Configuration", icon: Settings2 },
-  { to: "/vehicles", label: "Vehicles", icon: Activity }
+const navGroups = [
+  {
+    label: "Facility",
+    links: [
+      { to: "/", label: "Overview", icon: LayoutDashboard, end: true },
+      { to: "/layout", label: "Parking Layout", icon: Grid2x2 }
+    ]
+  },
+  {
+    label: "Operations",
+    links: [
+      { to: "/allocate", label: "Slot Allocation", icon: ArrowLeftRight },
+      { to: "/vehicles", label: "Vehicle Management", icon: CarFront },
+      { to: "/history", label: "Parking History", icon: History }
+    ]
+  },
+  {
+    label: "System",
+    links: [
+      { to: "/settings", label: "Settings", icon: Settings }
+    ]
+  }
 ];
 
 export default function Sidebar({ open, onClose }) {
+  const { user, logout } = useAuth();
+
   return (
     <>
-      {open && <button className="sidebar-backdrop" aria-label="Close menu" onClick={onClose} />}
-      <aside className={`sidebar ${open ? "sidebar-open" : ""}`}>
-        <div className="brand">
-          <div className="brand-mark"><CircleParking size={23} strokeWidth={2.3} /></div>
-          <div><div className="brand-name">wheel<span>slot</span></div><div className="brand-caption">PARKING OPERATIONS</div></div>
-          <button className="mobile-close" onClick={onClose} aria-label="Close menu"><X size={18}/></button>
+      {open && <button className="sidebar-backdrop" aria-label="Close navigation" onClick={onClose} />}
+      <aside className={`sidebar ${open ? "open" : ""}`}>
+        <div className="sb-head">
+          <div className="sb-brand">
+            <div className="sb-mark">
+              <WheelSlotLogo size={18} />
+            </div>
+            <div className="sb-wordmark">Wheel<span>Slot</span></div>
+          </div>
+          <button
+            className="mobile-only icon-btn"
+            style={{ background: "transparent", borderColor: "var(--ink-line)", color: "#b7b3ab" }}
+            onClick={onClose}
+            aria-label="Close menu"
+          >
+            <X size={16} />
+          </button>
         </div>
-        <div className="nav-label">WORKSPACE</div>
-        <nav className="nav-list">
-          {links.map(({ to, label, icon: Icon, end }) => (
-            <NavLink key={to} to={to} end={end} onClick={onClose} className={({isActive}) => `nav-link ${isActive ? "active" : ""}`}>
-              <Icon size={18} /><span>{label}</span>
-            </NavLink>
+
+        <nav className="sb-nav">
+          {navGroups.map(group => (
+            <div key={group.label}>
+              <div className="sb-group-label">{group.label}</div>
+              {group.links.map(({ to, label, icon: Icon, end }) => (
+                <NavLink
+                  key={to}
+                  to={to}
+                  end={end}
+                  onClick={onClose}
+                  className={({ isActive }) => `sb-link ${isActive ? "active" : ""}`}
+                >
+                  <Icon size={16} />
+                  <span>{label}</span>
+                </NavLink>
+              ))}
+            </div>
           ))}
         </nav>
-        <div className="sidebar-bottom">
-          <div className="system-card">
-            <div className="system-dot" />
-            <div><strong>Local system</strong><span>API connection on demand</span></div>
+
+        <div className="sb-footer">
+          <div className="sb-user">
+            <div className="sb-avatar">{initials(user?.fullName)}</div>
+            <div className="sb-user-meta">
+              <strong>{user?.fullName || "Operator"}</strong>
+              <span>{user?.role || "USER"}</span>
+            </div>
           </div>
-          <div className="sidebar-foot">WHEELSLOT <span>•</span> v1.0</div>
+          <button className="sb-logout" onClick={logout}>
+            <LogOut size={14} /> Sign out
+          </button>
         </div>
       </aside>
     </>

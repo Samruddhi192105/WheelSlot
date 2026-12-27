@@ -254,4 +254,92 @@ class ParkingServiceIntegrationTest {
             executor.shutdownNow();
         }
     }
+
+    @Test
+    @DisplayName("Shrinking around an occupied higher slot and re-expanding does not collide on slot numbers")
+    void testReconfigureAroundOccupiedHigherSlot() {
+        var lot = parkingService.createParkingLot(new ParkingLotRequest(
+                "Gap Lot", null, "Address", null, null, null, null, null, null, null, null, true));
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 2, lot.id())));
+
+        var first = parkingService.parkVehicle("BIKE1", 2, lot.id());
+        var second = parkingService.parkVehicle("BIKE2", 2, lot.id());
+        assertThat(first.slotNumber()).isEqualTo("A-01");
+        assertThat(second.slotNumber()).isEqualTo("A-02");
+
+        // Free A-01 while A-02 remains occupied, then shrink to 1 (deletes A-01) and expand back to 2
+        parkingService.unparkVehicle(" bike1 ");
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 1, lot.id())));
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 2, lot.id())));
+
+        var spaces = parkingService.getParkingLotSpaces(lot.id());
+        assertThat(spaces).extracting("slotNumber").containsExactly("A-01", "A-02");
+        assertThat(parkingService.getVacantSpaces(lot.id())).containsEntry(2, 1L);
+    }
+
+    @Test
+    @DisplayName("Unpark normalizes whitespace and casing and rejects blank plates")
+    void testUnparkNormalizationAndValidation() {
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(4, 1)));
+        parkingService.parkVehicle("  mh12ab1234  ", 4);
+
+        parkingService.unparkVehicle("  mh12ab1234 ");
+        assertThat(parkingService.getVacantSpaces()).containsEntry(4, 1L);
+
+        assertThrows(ParkingException.class, () -> parkingService.unparkVehicle("   "));
+        assertThrows(ParkingException.class, () -> parkingService.unparkVehicle(null));
+    }
+
+    @Test
+    @DisplayName("Spaces are sorted numerically and shrink removes highest slot number")
+    void testNumericSlotOrdering() {
+        var lot = parkingService.createParkingLot(new ParkingLotRequest(
+                "Order Lot", null, "Address", null, null, null, null, null, null, null, null, true));
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 10, lot.id())));
+
+        var spaces = parkingService.getParkingLotSpaces(lot.id());
+        assertThat(spaces).extracting("slotNumber")
+                .containsExactly("A-01", "A-02", "A-03", "A-04", "A-05", "A-06", "A-07", "A-08", "A-09", "A-10");
+
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(2, 9, lot.id())));
+        var reduced = parkingService.getParkingLotSpaces(lot.id());
+        assertThat(reduced).extracting("slotNumber")
+                .containsExactly("A-01", "A-02", "A-03", "A-04", "A-05", "A-06", "A-07", "A-08", "A-09");
+    }
+
+    @Test
+    @DisplayName("Null configuration entries are rejected with ParkingException")
+    void testNullConfigurationRejected() {
+        assertThrows(ParkingException.class, () -> parkingService.configureParkingSpaces(null));
+        assertThrows(ParkingException.class,
+                () -> parkingService.configureParkingSpaces(java.util.Collections.singletonList(null)));
+    }
+
+    @Test
+    @DisplayName("Reserved slots are excluded from automatic allocation and protected from removal")
+    void testReservedSlotLifecycle() {
+        var lot = parkingService.createParkingLot(new ParkingLotRequest(
+                "Reserve Lot", null, "Address", null, null, null, null, null, null, null, null, true));
+        parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(4, 2, lot.id())));
+
+        var spaces = parkingService.getParkingLotSpaces(lot.id());
+        var slot1 = spaces.get(0);
+        var reserved = parkingService.updateSlotReservation(slot1.id(), true, "Fleet Director", null);
+        assertThat(reserved.reserved()).isTrue();
+        assertThat(reserved.reservedFor()).isEqualTo("Fleet Director");
+        assertThat(parkingService.getVacantSpaces(lot.id())).containsEntry(4, 1L);
+
+        var parked = parkingService.parkVehicle("RES001", 4, lot.id());
+        assertThat(parked.slotNumber()).isEqualTo("C-02");
+
+        assertThrows(ParkingException.class,
+                () -> parkingService.configureParkingSpaces(List.of(new ParkingConfigurationRequest(4, 1, lot.id()))));
+
+        var sessions = parkingService.getSessionsForUser(null);
+        assertThat(sessions).isNotEmpty();
+        assertThat(sessions.get(0).status()).isEqualTo("ACTIVE");
+
+        parkingService.unparkVehicle("RES001");
+        assertThat(parkingService.getSessionsForUser(null).get(0).status()).isEqualTo("COMPLETED");
+    }
 }

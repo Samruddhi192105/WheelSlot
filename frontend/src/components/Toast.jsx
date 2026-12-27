@@ -1,13 +1,15 @@
-import { CheckCircle2, AlertCircle, X } from "lucide-react";
+import { AlertCircle, CheckCircle2, X } from "lucide-react";
 
 export default function Toast({ toast, onClose }) {
   if (!toast) return null;
-  const good = toast.type === "success";
-  const Icon = good ? CheckCircle2 : AlertCircle;
+  const isError = toast.type === "error";
   return (
-    <div className={`toast ${good ? "toast-success" : "toast-error"}`} role="status">
-      <Icon size={19}/><span>{toast.message}</span>
-      <button onClick={onClose} aria-label="Dismiss"><X size={16}/></button>
+    <div className={`toast ${isError ? "error" : ""}`} role="status">
+      {isError ? <AlertCircle size={17} style={{ color: "var(--orange)", flex: "none" }} /> : <CheckCircle2 size={17} style={{ color: "#34d399", flex: "none" }} />}
+      <span>{toast.message}</span>
+      <button onClick={onClose} aria-label="Dismiss notification">
+        <X size={15} />
+      </button>
     </div>
   );
 }

@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.parking.controller.ParkingControllerWebTest" time="11.258" tests="6" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="d:\PROJECTS\Wheel-Based-Parking-Management-System\target\test-classes;d:\PROJECTS\Wheel-Based-Parking-Management-System\target\classes;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.5\spring-boot-starter-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.5\spring-boot-starter-aop-3.2.5.jar;C:\Users\HP\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.5\spring-boot-starter-jdbc-3.2.5.jar;C:\Users\HP\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jdbc\6.1.6\spring-jdbc-6.1.6.jar;C:\Users\HP\.m2\repository\org\hibernate\orm\hibernate-core\6.4.4.Final\hibernate-core-6.4.4.Final.jar;C:\Users\HP\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\HP\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\HP\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\HP\.m2\repository\io\smallrye\jandex\3.1.2\jandex-3.1.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy\1.14.13\byte-buddy-1.14.13.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\HP\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\HP\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\HP\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-jpa\3.2.5\spring-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-commons\3.2.5\spring-data-commons-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-orm\6.1.6\spring-orm-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-context\6.1.6\spring-context-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-tx\6.1.6\spring-tx-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-beans\6.1.6\spring-beans-6.1.6.jar;C:\Users\HP\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\HP\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aspects\6.1.6\spring-aspects-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.5\spring-boot-starter-web-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.5\spring-boot-starter-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot\3.2.5\spring-boot-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.5\spring-boot-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.5\spring-boot-starter-logging-3.2.5.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\HP\.m2\repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;C:\Users\HP\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.5\spring-boot-starter-json-3.2.5.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.5\spring-boot-starter-tomcat-3.2.5.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.20\tomcat-embed-core-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.20\tomcat-embed-el-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.20\tomcat-embed-websocket-10.1.20.jar;C:\Users\HP\.m2\repository\org\springframework\spring-web\6.1.6\spring-web-6.1.6.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-observation\1.12.5\micrometer-observation-1.12.5.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-commons\1.12.5\micrometer-commons-1.12.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-webmvc\6.1.6\spring-webmvc-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-expression\6.1.6\spring-expression-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.5\spring-boot-starter-security-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aop\6.1.6\spring-aop-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-config\6.2.4\spring-security-config-6.2.4.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-core\6.2.4\spring-security-core-6.2.4.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-crypto\6.2.4\spring-security-crypto-6.2.4.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-web\6.2.4\spring-security-web-6.2.4.jar;C:\Users\HP\.m2\repository\io\jsonwebtoken\jjwt-api\0.12.6\jjwt-api-0.12.6.jar;C:\Users\HP\.m2\repository\io\jsonwebtoken\jjwt-impl\0.12.6\jjwt-impl-0.12.6.jar;C:\Users\HP\.m2\repository\io\jsonwebtoken\jjwt-jackson\0.12.6\jjwt-jackson-0.12.6.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;C:\Users\HP\.m2\repository\org\postgresql\postgresql\42.6.2\postgresql-42.6.2.jar;C:\Users\HP\.m2\repository\org\checkerframework\checker-qual\3.31.0\checker-qual-3.31.0.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.5\spring-boot-starter-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test\3.2.5\spring-boot-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.5\spring-boot-test-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\HP\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\HP\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\HP\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\HP\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\HP\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\HP\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\HP\.m2\repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\HP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar;C:\Users\HP\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;C:\Users\HP\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\HP\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-core\6.1.6\spring-core-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jcl\6.1.6\spring-jcl-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-test\6.1.6\spring-test-6.1.6.jar;C:\Users\HP\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\HP\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\HP\AppData\Local\Temp\surefire8480761608323098648\surefirebooter-20261227192301665_3.jar C:\Users\HP\AppData\Local\Temp\surefire8480761608323098648 2026-12-27T19-23-01_532-jvmRun1 surefire-20261227192301665_1tmp surefire_0-20261227192301665_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="ParkingControllerWebTest"/>
+    <property name="surefire.test.class.path" value="d:\PROJECTS\Wheel-Based-Parking-Management-System\target\test-classes;d:\PROJECTS\Wheel-Based-Parking-Management-System\target\classes;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\3.2.5\spring-boot-starter-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-aop\3.2.5\spring-boot-starter-aop-3.2.5.jar;C:\Users\HP\.m2\repository\org\aspectj\aspectjweaver\1.9.22\aspectjweaver-1.9.22.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.2.5\spring-boot-starter-jdbc-3.2.5.jar;C:\Users\HP\.m2\repository\com\zaxxer\HikariCP\5.0.1\HikariCP-5.0.1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jdbc\6.1.6\spring-jdbc-6.1.6.jar;C:\Users\HP\.m2\repository\org\hibernate\orm\hibernate-core\6.4.4.Final\hibernate-core-6.4.4.Final.jar;C:\Users\HP\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\HP\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\jboss\logging\jboss-logging\3.5.3.Final\jboss-logging-3.5.3.Final.jar;C:\Users\HP\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\HP\.m2\repository\io\smallrye\jandex\3.1.2\jandex-3.1.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\classmate\1.6.0\classmate-1.6.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy\1.14.13\byte-buddy-1.14.13.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\HP\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\HP\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\HP\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\HP\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\HP\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-jpa\3.2.5\spring-data-jpa-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\data\spring-data-commons\3.2.5\spring-data-commons-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-orm\6.1.6\spring-orm-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-context\6.1.6\spring-context-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-tx\6.1.6\spring-tx-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-beans\6.1.6\spring-beans-6.1.6.jar;C:\Users\HP\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\HP\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aspects\6.1.6\spring-aspects-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.2.5\spring-boot-starter-web-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter\3.2.5\spring-boot-starter-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot\3.2.5\spring-boot-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.2.5\spring-boot-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.2.5\spring-boot-starter-logging-3.2.5.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\HP\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.21.1\log4j-to-slf4j-2.21.1.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.21.1\log4j-api-2.21.1.jar;C:\Users\HP\.m2\repository\org\slf4j\jul-to-slf4j\2.0.13\jul-to-slf4j-2.0.13.jar;C:\Users\HP\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.2.5\spring-boot-starter-json-3.2.5.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.15.4\jackson-datatype-jdk8-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.15.4\jackson-datatype-jsr310-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.15.4\jackson-module-parameter-names-2.15.4.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.2.5\spring-boot-starter-tomcat-3.2.5.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.20\tomcat-embed-core-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.20\tomcat-embed-el-10.1.20.jar;C:\Users\HP\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.20\tomcat-embed-websocket-10.1.20.jar;C:\Users\HP\.m2\repository\org\springframework\spring-web\6.1.6\spring-web-6.1.6.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-observation\1.12.5\micrometer-observation-1.12.5.jar;C:\Users\HP\.m2\repository\io\micrometer\micrometer-commons\1.12.5\micrometer-commons-1.12.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-webmvc\6.1.6\spring-webmvc-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-expression\6.1.6\spring-expression-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-security\3.2.5\spring-boot-starter-security-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\spring-aop\6.1.6\spring-aop-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-config\6.2.4\spring-security-config-6.2.4.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-core\6.2.4\spring-security-core-6.2.4.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-crypto\6.2.4\spring-security-crypto-6.2.4.jar;C:\Users\HP\.m2\repository\org\springframework\security\spring-security-web\6.2.4\spring-security-web-6.2.4.jar;C:\Users\HP\.m2\repository\io\jsonwebtoken\jjwt-api\0.12.6\jjwt-api-0.12.6.jar;C:\Users\HP\.m2\repository\io\jsonwebtoken\jjwt-impl\0.12.6\jjwt-impl-0.12.6.jar;C:\Users\HP\.m2\repository\io\jsonwebtoken\jjwt-jackson\0.12.6\jjwt-jackson-0.12.6.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.4\jackson-databind-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.4\jackson-annotations-2.15.4.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.4\jackson-core-2.15.4.jar;C:\Users\HP\.m2\repository\org\postgresql\postgresql\42.6.2\postgresql-42.6.2.jar;C:\Users\HP\.m2\repository\org\checkerframework\checker-qual\3.31.0\checker-qual-3.31.0.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.2.5\spring-boot-starter-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test\3.2.5\spring-boot-test-3.2.5.jar;C:\Users\HP\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.2.5\spring-boot-test-autoconfigure-3.2.5.jar;C:\Users\HP\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\HP\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\HP\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\HP\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\HP\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\HP\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\HP\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\HP\.m2\repository\org\awaitility\awaitility\4.2.1\awaitility-4.2.1.jar;C:\Users\HP\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\HP\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\HP\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-core\5.7.0\mockito-core-5.7.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar;C:\Users\HP\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\HP\.m2\repository\org\mockito\mockito-junit-jupiter\5.7.0\mockito-junit-jupiter-5.7.0.jar;C:\Users\HP\.m2\repository\org\skyscreamer\jsonassert\1.5.1\jsonassert-1.5.1.jar;C:\Users\HP\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\HP\.m2\repository\org\springframework\spring-core\6.1.6\spring-core-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-jcl\6.1.6\spring-jcl-6.1.6.jar;C:\Users\HP\.m2\repository\org\springframework\spring-test\6.1.6\spring-test-6.1.6.jar;C:\Users\HP\.m2\repository\org\xmlunit\xmlunit-core\2.9.1\xmlunit-core-2.9.1.jar;C:\Users\HP\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-08-18"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="d:\PROJECTS\Wheel-Based-Parking-Management-System"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="C:\Users\HP\AppData\Local\Temp\surefire8480761608323098648\surefirebooter-20261227192301665_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.12.1+1-LTS"/>
+    <property name="user.name" value="HP"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.12.1+1"/>
+    <property name="localRepository" value="C:\Users\HP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\HP\AppData\Local\Temp\"/>
+    <property name="com.zaxxer.hikari.pool_number" value="7"/>
+    <property name="java.version" value="21.0.12.1"/>
+    <property name="user.dir" value="d:\PROJECTS\Wheel-Based-Parking-Management-System"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="22892"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\HP\.gemini\antigravity\plugin_cli_shims\agy-plugin-cli-2423842128;C:/Users/HP/.gemini/antigravity/bin;C:\Users\HP\AppData\Roaming\Antigravity\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\MongoDB\Server\8.2\bin;C:\Program Files\MongoDB\Tools\100\bin;D:\Git\cmd;C:\Program Files\nodejs\;C:\Users\HP\Downloads\php-8.5.5-Win32-vs17-x64;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Program Files\apache-maven-3.9.16\bin;C:\Program Files\PostgreSQL\18\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\HP\AppData\Local\Programs\Python\Launcher\;C:\Users\HP\AppData\Local\Microsoft\WindowsApps;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\HP\AppData\Local\GitHubDesktop\bin;C:\Users\HP\AppData\Roaming\npm;C:\Users\HP\AppData\Local\Python\bin;C:\Users\HP\AppData\Local\Programs\Ollama;C:\Users\HP\AppData\Local\Programs\DockerDesktop\resources\bin;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.12.1+1-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="protectedEndpointRequiresAuth" classname="com.example.parking.controller.ParkingControllerWebTest" time="1.239">
+    <system-out><![CDATA[19:23:02.520 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.parking.controller.ParkingControllerWebTest]: ParkingControllerWebTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:23:02.631 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.parking.ParkingApplication for test class com.example.parking.controller.ParkingControllerWebTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:03.042+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:03.043+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:03.764+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:03.831+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:04.595+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:04.682+05:30  INFO 22892 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-12-27T19:23:04.718+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:05.105+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:05.166+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-27T19:23:05.382+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:05.388+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-27T19:23:06.443+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:06.496+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:07.063+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+2026-12-27T19:23:07.205+05:30  INFO 22892 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:07.942+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:07.986+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6eff893b-9a6e-4d34-9184-d545ea43e02a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:08.381+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@a6cb2c9, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3c32f3d8, org.springframework.security.web.context.SecurityContextHolderFilter@55a8f92d, org.springframework.security.web.header.HeaderWriterFilter@b926efa, org.springframework.web.filter.CorsFilter@46700301, org.springframework.security.web.authentication.logout.LogoutFilter@4eff65ce, com.example.parking.security.JwtAuthenticationFilter@242c4a94, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1ec690bd, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6e4d660, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@17f4276b, org.springframework.security.web.session.SessionManagementFilter@18d6ac02, org.springframework.security.web.access.ExceptionTranslationFilter@46e2a773, org.springframework.security.web.access.intercept.AuthorizationFilter@4eaf08f4]
+2026-12-27T19:23:08.825+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:08.825+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:08.826+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-27T19:23:08.853+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 6.071 seconds (process running for 7.039)
+2026-12-27T19:23:08.857+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+2026-12-27T19:23:08.891+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-27T19:23:08.900+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-27T19:23:08.902+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:08.925+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:08.925+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:09.063+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:09.081+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:09.174+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:09.176+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:09.181+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:09.182+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-27T19:23:09.183+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:09.194+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-27T19:23:09.308+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:09.315+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:09.342+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:09.436+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:09.444+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: da87802e-0a34-48f6-a97f-ae54b3d198ac
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:09.511+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6bc6400e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2f0765f7, org.springframework.security.web.context.SecurityContextHolderFilter@23c6556b, org.springframework.security.web.header.HeaderWriterFilter@cf9a1f1, org.springframework.web.filter.CorsFilter@47814094, org.springframework.security.web.authentication.logout.LogoutFilter@22eccd2c, com.example.parking.security.JwtAuthenticationFilter@7b4185ea, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@631990cc, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@222e4377, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@51e513b7, org.springframework.security.web.session.SessionManagementFilter@19710bd9, org.springframework.security.web.access.ExceptionTranslationFilter@3a2f4611, org.springframework.security.web.access.intercept.AuthorizationFilter@5d39797a]
+2026-12-27T19:23:09.581+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:09.581+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:09.596+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 15 ms
+2026-12-27T19:23:09.602+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 0.697 seconds (process running for 7.788)
+2026-12-27T19:23:09.602+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+]]></system-out>
+    <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.13\byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+  <testcase name="configureMissingLotReturnsNotFound" classname="com.example.parking.controller.ParkingControllerWebTest" time="1.018">
+    <system-out><![CDATA[2026-12-27T19:23:10.130+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-27T19:23:10.135+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-27T19:23:10.135+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:10.170+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:10.171+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:10.331+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:10.334+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:10.414+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:10.417+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:10.417+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:10.417+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-27T19:23:10.417+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:10.417+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-27T19:23:10.514+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:10.531+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:10.567+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:10.657+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:10.664+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 635448d5-96dd-40d2-b680-b8328ceb97a5
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:10.722+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@700cc0e6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@746169cd, org.springframework.security.web.context.SecurityContextHolderFilter@28bbac99, org.springframework.security.web.header.HeaderWriterFilter@8d11a2c, org.springframework.web.filter.CorsFilter@72294513, org.springframework.security.web.authentication.logout.LogoutFilter@579a6e64, com.example.parking.security.JwtAuthenticationFilter@53b0fbf6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5d7e9c4d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5d7efdb4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@10357889, org.springframework.security.web.session.SessionManagementFilter@63838642, org.springframework.security.web.access.ExceptionTranslationFilter@49e35c6, org.springframework.security.web.access.intercept.AuthorizationFilter@5496cd02]
+2026-12-27T19:23:10.781+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:10.781+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:10.781+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-27T19:23:10.781+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 0.639 seconds (process running for 8.978)
+2026-12-27T19:23:10.781+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+Hibernate: insert into users (active,created_at,email,full_name,password_hash,role,id) values (?,?,?,?,?,?,?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0 where pl1_0.id=?
+]]></system-out>
+  </testcase>
+  <testcase name="roleBasedAuthorizationEnforced" classname="com.example.parking.controller.ParkingControllerWebTest" time="0.733">
+    <system-out><![CDATA[2026-12-27T19:23:11.147+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-27T19:23:11.150+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-12-27T19:23:11.151+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:11.170+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:11.170+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:11.293+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:11.315+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 20 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:11.381+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:11.389+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:11.393+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:11.394+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-27T19:23:11.394+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn30: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:11.394+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-27T19:23:11.453+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:11.457+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:11.461+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:11.539+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:11.539+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: d37f160d-8549-4f3e-aad0-c89e19b8602e
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:11.620+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@60d14dca, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@15892443, org.springframework.security.web.context.SecurityContextHolderFilter@1de306c9, org.springframework.security.web.header.HeaderWriterFilter@2cb34e1e, org.springframework.web.filter.CorsFilter@72a48403, org.springframework.security.web.authentication.logout.LogoutFilter@9af804b, com.example.parking.security.JwtAuthenticationFilter@7cb13e56, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@22272bac, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@14d25248, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@21fba6fd, org.springframework.security.web.session.SessionManagementFilter@4c4a8ffe, org.springframework.security.web.access.ExceptionTranslationFilter@257a59c, org.springframework.security.web.access.intercept.AuthorizationFilter@1408e09a]
+2026-12-27T19:23:11.677+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:11.677+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:11.677+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-27T19:23:11.681+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 0.529 seconds (process running for 9.872)
+2026-12-27T19:23:11.686+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+Hibernate: insert into users (active,created_at,email,full_name,password_hash,role,id) values (?,?,?,?,?,?,?)
+Hibernate: insert into users (active,created_at,email,full_name,password_hash,role,id) values (?,?,?,?,?,?,?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0
+]]></system-out>
+  </testcase>
+  <testcase name="malformedJsonReturnsBadRequest" classname="com.example.parking.controller.ParkingControllerWebTest" time="0.518">
+    <system-out><![CDATA[2026-12-27T19:23:11.881+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-27T19:23:11.884+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-12-27T19:23:11.884+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:11.898+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:11.899+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:11.998+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:12.007+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:12.066+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:12.066+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:12.066+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:12.066+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-27T19:23:12.074+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection conn40: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:12.074+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-27T19:23:12.138+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:12.144+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:12.162+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:12.216+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:12.216+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: fd1a41d4-990d-46ab-b451-49af7436f486
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:12.266+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4bb408d1, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6084d56b, org.springframework.security.web.context.SecurityContextHolderFilter@38207d19, org.springframework.security.web.header.HeaderWriterFilter@5d165dce, org.springframework.web.filter.CorsFilter@53e1be66, org.springframework.security.web.authentication.logout.LogoutFilter@11275783, com.example.parking.security.JwtAuthenticationFilter@406b5725, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5ec4d81b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@31d31620, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1275d11b, org.springframework.security.web.session.SessionManagementFilter@98243dc, org.springframework.security.web.access.ExceptionTranslationFilter@7a838036, org.springframework.security.web.access.intercept.AuthorizationFilter@401038b1]
+2026-12-27T19:23:12.322+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:12.322+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:12.322+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-27T19:23:12.325+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 0.439 seconds (process running for 10.511)
+2026-12-27T19:23:12.325+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+Hibernate: insert into users (active,created_at,email,full_name,password_hash,role,id) values (?,?,?,?,?,?,?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+]]></system-out>
+  </testcase>
+  <testcase name="corsAllowsPutAndPatch" classname="com.example.parking.controller.ParkingControllerWebTest" time="0.485">
+    <system-out><![CDATA[2026-12-27T19:23:12.410+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-27T19:23:12.412+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-12-27T19:23:12.413+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:12.422+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:12.422+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:12.520+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:12.536+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:12.583+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:12.585+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:12.588+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:12.588+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-12-27T19:23:12.588+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection conn50: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:12.588+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-12-27T19:23:12.653+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:12.658+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:12.681+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:12.789+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:12.797+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 2c55f94c-b5ff-4197-a642-2db3f6dc3178
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:12.831+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@c7934ea, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@42404d83, org.springframework.security.web.context.SecurityContextHolderFilter@6066c4ff, org.springframework.security.web.header.HeaderWriterFilter@1c4de603, org.springframework.web.filter.CorsFilter@63a26b8f, org.springframework.security.web.authentication.logout.LogoutFilter@28ccc769, com.example.parking.security.JwtAuthenticationFilter@5b58129f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@70b11d74, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@33f909f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1b124b4c, org.springframework.security.web.session.SessionManagementFilter@3d381435, org.springframework.security.web.access.ExceptionTranslationFilter@d13ba95, org.springframework.security.web.access.intercept.AuthorizationFilter@2faaec43]
+2026-12-27T19:23:12.878+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:12.878+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:12.879+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-27T19:23:12.881+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 0.466 seconds (process running for 11.07)
+2026-12-27T19:23:12.881+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+]]></system-out>
+  </testcase>
+  <testcase name="registerLoginAndMeFlow" classname="com.example.parking.controller.ParkingControllerWebTest" time="0.706">
+    <system-out><![CDATA[2026-12-27T19:23:12.897+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+2026-12-27T19:23:12.899+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-12-27T19:23:12.900+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-27T19:23:12.907+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Starting ParkingControllerWebTest using Java 21.0.12.1 with PID 22892 (started by HP in d:\PROJECTS\Wheel-Based-Parking-Management-System)
+2026-12-27T19:23:12.907+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T19:23:12.997+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T19:23:13.014+05:30  INFO 22892 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 5 JPA repository interfaces.
+2026-12-27T19:23:13.053+05:30  INFO 22892 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T19:23:13.053+05:30  INFO 22892 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T19:23:13.064+05:30  INFO 22892 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T19:23:13.064+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2026-12-27T19:23:13.067+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection conn60: url=jdbc:h2:mem:testdb user=SA
+2026-12-27T19:23:13.067+05:30  INFO 22892 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2026-12-27T19:23:13.123+05:30  INFO 22892 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists parking_lots cascade 
+Hibernate: drop table if exists parking_sessions cascade 
+Hibernate: drop table if exists parking_spaces cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: drop table if exists vehicles cascade 
+Hibernate: create table parking_lots (active boolean not null, closing_time time(6), latitude float(53), longitude float(53), opening_time time(6), created_at timestamp(6) with time zone not null, description varchar(2000), address varchar(255) not null, city varchar(255), contact_number varchar(255), id varchar(255) not null, name varchar(255) not null, postal_code varchar(255), state varchar(255), primary key (id))
+Hibernate: create table parking_sessions (wheel_count integer not null, entry_time timestamp(6) with time zone not null, exit_time timestamp(6) with time zone, allocated_by varchar(255), id varchar(255) not null, license_plate varchar(255) not null, owner_id varchar(255), parking_lot_id varchar(255) not null, parking_lot_name varchar(255) not null, parking_space_id varchar(255) not null, slot_number varchar(255) not null, status varchar(255) not null check (status in ('ACTIVE','COMPLETED')), primary key (id))
+Hibernate: create table parking_spaces (is_occupied boolean not null, reserved boolean not null, wheel_category integer not null, id varchar(255) not null, occupied_by_vehicle_license_plate varchar(255) unique, parking_lot_id varchar(255), reserved_by_user_id varchar(255), reserved_for varchar(255), slot_number varchar(255), primary key (id), constraint uk_parking_lot_slot unique (parking_lot_id, slot_number))
+Hibernate: create table users (active boolean not null, created_at timestamp(6) with time zone not null, email varchar(255) not null unique, full_name varchar(255) not null, id varchar(255) not null, password_hash varchar(255) not null, role varchar(255) not null check (role in ('ADMIN','USER')), primary key (id))
+Hibernate: create table vehicles (wheel_count integer not null, license_plate varchar(255) not null, owner_id varchar(255), parked_in_space_id varchar(255), primary key (license_plate))
+Hibernate: alter table if exists parking_spaces add constraint FKdsmsydetckoe1njquqobx15au foreign key (parking_lot_id) references parking_lots
+2026-12-27T19:23:13.131+05:30  INFO 22892 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T19:23:13.150+05:30  WARN 22892 --- [           main] c.example.parking.security.JwtService    : JWT_SECRET is not set. Using an ephemeral runtime key; tokens will invalidate on server restart.
+Hibernate: select pl1_0.id,pl1_0.active,pl1_0.address,pl1_0.city,pl1_0.closing_time,pl1_0.contact_number,pl1_0.created_at,pl1_0.description,pl1_0.latitude,pl1_0.longitude,pl1_0.name,pl1_0.opening_time,pl1_0.postal_code,pl1_0.state from parking_lots pl1_0
+Hibernate: select ps1_0.id,ps1_0.is_occupied,ps1_0.occupied_by_vehicle_license_plate,ps1_0.parking_lot_id,ps1_0.reserved,ps1_0.reserved_by_user_id,ps1_0.reserved_for,ps1_0.slot_number,ps1_0.wheel_category from parking_spaces ps1_0
+Hibernate: insert into parking_lots (active,address,city,closing_time,contact_number,created_at,description,latitude,longitude,name,opening_time,postal_code,state,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+2026-12-27T19:23:13.218+05:30  WARN 22892 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-27T19:23:13.222+05:30  WARN 22892 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 144a85bf-50dc-46d4-a288-d4e988510e40
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-27T19:23:13.263+05:30  INFO 22892 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7f699066, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@48afc94c, org.springframework.security.web.context.SecurityContextHolderFilter@5b832bf7, org.springframework.security.web.header.HeaderWriterFilter@7ec77f27, org.springframework.web.filter.CorsFilter@16471411, org.springframework.security.web.authentication.logout.LogoutFilter@664a3770, com.example.parking.security.JwtAuthenticationFilter@30817a0f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3ae7e1f2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7f9c9fce, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1f0b18ed, org.springframework.security.web.session.SessionManagementFilter@17698f4c, org.springframework.security.web.access.ExceptionTranslationFilter@43645c21, org.springframework.security.web.access.intercept.AuthorizationFilter@785e236f]
+2026-12-27T19:23:13.306+05:30  INFO 22892 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-27T19:23:13.306+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-27T19:23:13.307+05:30  INFO 22892 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-27T19:23:13.310+05:30  INFO 22892 --- [           main] c.e.p.c.ParkingControllerWebTest         : Started ParkingControllerWebTest in 0.409 seconds (process running for 11.496)
+2026-12-27T19:23:13.310+05:30  INFO 22892 --- [           main] c.e.parking.security.AdminBootstrap      : ADMIN_EMAIL/ADMIN_PASSWORD not configured; skipping admin bootstrap.
+Hibernate: select u1_0.id from users u1_0 where upper(u1_0.email)=upper(?) fetch first ? rows only
+Hibernate: insert into users (active,created_at,email,full_name,password_hash,role,id) values (?,?,?,?,?,?,?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+Hibernate: select u1_0.id,u1_0.active,u1_0.created_at,u1_0.email,u1_0.full_name,u1_0.password_hash,u1_0.role from users u1_0 where upper(u1_0.email)=upper(?)
+]]></system-out>
+  </testcase>
+</testsuite>
