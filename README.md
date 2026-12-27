@@ -242,17 +242,6 @@ cd frontend
 npm run build
 ```
 
-## 🗺️ Upcoming Development
-
-The next development phase focuses on improving the parking experience:
-
-1. Multi-location parking management.
-2. Facility-specific parking space allocation.
-3. OpenStreetMap and Leaflet integration.
-4. Nearby parking discovery.
-5. Interactive parking availability markers.
-6. Improved slot allocation and concurrency handling.
-
 ## 🔒 Security and Configuration
 
 - Keep database credentials outside source control.
