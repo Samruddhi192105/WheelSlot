@@ -1,10 +1,10 @@
-# 🚗 WheelSlot – Wheel-Based Parking Management System
+# WheelSlot – Wheel-Based Parking Management System
 
 WheelSlot is a web-based parking management system designed to simplify parking space allocation and vehicle management based on wheel categories. It helps manage parking capacity, track vehicle occupancy, and allocate suitable parking spaces efficiently.
 
 The application provides a centralized dashboard for monitoring parking availability and managing vehicle entry and exit through a React frontend and Spring Boot backend.
 
-## ✨ Features
+## Features
 
 ### Current Application Features
 
@@ -30,7 +30,7 @@ The application provides a centralized dashboard for monitoring parking availabi
 
 *Planned enhancements are subject to implementation.*
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -46,7 +46,7 @@ The application provides a centralized dashboard for monitoring parking availabi
 | Containerization | Docker, Docker Compose |
 | Maps (planned) | OpenStreetMap, Leaflet, React-Leaflet |
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```text
                  USER
@@ -72,7 +72,7 @@ The application provides a centralized dashboard for monitoring parking availabi
                      PostgreSQL
 ```
 
-## ⚙️ Prerequisites
+## Prerequisites
 
 Install the following before running the project:
 
@@ -92,7 +92,7 @@ docker --version
 mvn -version
 ```
 
-## 🚀 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -193,7 +193,7 @@ Frontend URL:
 http://localhost:5173
 ```
 
-## 🔗 REST API Endpoints
+## REST API Endpoints
 
 Base URL:
 
@@ -210,7 +210,7 @@ http://localhost:8080/parking-system
 | POST | `/park` | Park a vehicle |
 | POST | `/unpark` | Unpark a vehicle |
 
-## 🗄️ Database
+## Database
 
 The application currently uses PostgreSQL to persist parking and vehicle information.
 
@@ -227,7 +227,7 @@ The application currently uses PostgreSQL to persist parking and vehicle informa
 - Wheel count
 - Assigned parking space ID
 
-## 🧪 Testing
+## Testing
 
 Run backend tests:
 
@@ -242,7 +242,7 @@ cd frontend
 npm run build
 ```
 
-## 🔒 Security and Configuration
+## Security and Configuration
 
 - Keep database credentials outside source control.
 - Never commit `.env` files containing secrets.
@@ -250,13 +250,13 @@ npm run build
 - Restrict CORS to trusted frontend origins.
 - Use environment variables for deployment configuration.
 
-## 👩‍💻 Development
+## Development
 
 Contributions and suggestions are welcome.
 
 For feature requests or bug reports, open an issue in the GitHub repository.
 
-## 📌 Project Information
+## Project Information
 
 **Project Name:** WheelSlot
 
